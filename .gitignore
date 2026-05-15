@@ -1,0 +1,16 @@
+﻿# Local generated/output files
+k2-studio-website.zip
+material_stickers_svg.rar
+material_stickers_pdf/
+material_stickers_svg/
+material_stickers_svg_template1/
+studio_ad_design/
+assets/gallery-integrated-models.png
+assets/project-red-roof-model.png
+assets/project-yellow-section-model.png
+generate_material_stickers.py
+generate_material_stickers_template1.py
+generate_material_sticker_pdfs.py
+generate_material_sticker_pdfs_chrome.py
+generate_template2_no_border_pdfs.py
+split_template2_pdf.py
